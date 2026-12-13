@@ -19,7 +19,7 @@ This library is a research and reuse catalogue. A project being listed here does
 | 09 | Dashboards & seller tools | Analytics, inventory, seller and admin interfaces |
 | 10 | Typography & fonts | Open-source typefaces and typography resources |
 | 11 | Utilities & libraries | Useful HTML, CSS and JavaScript libraries |
-| 12 | Inspiration & references | Exceptional interfaces and websites worth studying |
+| 12 | Inspiration & references | Exceptional interfaces and websites worth studying |\n| 13 | Design tools & code generation | Screenshot-to-code, visual editors and website recreation tools |\n| 14 | UI libraries & design systems | Framework-based component libraries and visual patterns |\n| 15 | AI design skills & references | Agent skills, design analysis and prompt collections |\n| 16 | Testing & quality | Browser automation, end-to-end testing and quality checks |
 
 ## Repository entry template
 
