@@ -54,7 +54,9 @@ Use this template for every project added to the catalogue:
 
 ## VYLO compatibility priorities
 
-- Current prototype: single `index.html` with inline CSS and JavaScript; no build step.
-- Future application: React, TypeScript and Tailwind may be used where appropriate.
+- Production direction: use a proper React + TypeScript application with a build pipeline, routing, reusable components, tests and backend integration.
+- The existing single-file prototype is a reference for existing functionality and visual decisions, not a technical constraint.
+- See [VYLO Production Architecture](VYLO-PRODUCTION-ARCHITECTURE.md) for the recommended stack, structure, security, internationalisation and delivery phases.
+- Evaluate every library against the production architecture; do not reject useful tools solely because they do not run in a standalone HTML file.
 - Visual direction: premium, clean, product-led, accessible and responsive.
 - Brand: VYLO's own emerald/mint identity; do not copy another brand's visual identity.
