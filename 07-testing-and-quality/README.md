@@ -1,26 +1,10 @@
-# Testing & Quality
 
-## 1. Playwright
 
-- **Repository:** https://github.com/microsoft/playwright
-- **Description:** Browser automation and end-to-end testing framework. Drives Chromium, Firefox and WebKit through one API; also provides tooling for coding agents.
-- **Useful areas:** Verify navigation, search, filters, product detail flows, forms, responsive behaviour, keyboard interaction and regression tests.
-- **Technology:** JavaScript / TypeScript, Node.js; supports Playwright Test, CLI, MCP and browser automation.
-- **Licence:** Apache-2.0.
-- **VYLO use:** High-value testing tool once the prototype has stable interactions. Build tests around real user journeys and important failure states, not only screenshots.
-- **Current prototype fit:** Can test the existing HTML site in a browser, but requires a Node-based test setup outside the deployed single HTML file.
+## 2. Cloudflare Security Audit Skill
 
-## Suggested VYLO smoke-test journeys
-
-- Open the homepage at mobile and desktop widths.
-- Search for a product and clear the query.
-- Apply and reset filters.
-- Open a listing and inspect its gallery.
-- Start a seller conversation.
-- Validate required form fields and error messages.
-- Check navigation, back behaviour and empty states.
-- Confirm keyboard focus is visible and controls have accessible names.
-- Check that reduced-motion preferences are respected.
-- Confirm no horizontal overflow at narrow widths.
-
-Never mark a test as passing unless it has actually been run against the current build.
+- **Repository:** https://github.com/nightmaregaming6969-art/cloudflare-security-audit-skill
+- **Description:** Coding-agent skill for structured, multi-phase security reviews: reconnaissance, coverage-led hunting, independent validation, structured findings and reporting. Its README describes it as derived from the approach behind Cloudflare's vulnerability-discovery harness; this fork is not itself an official Cloudflare repository.
+- **Technology:** Agent skill with Node.js validators and an environment that supports isolated agents. The documented workflow requires an OS-enforced sandbox for running target-controlled code, with external networking disabled and resource limits enforced.
+- **Licence:** MIT (LICENSE inspected).
+- **VYLO use:** High-value candidate for a security review before production launches and after major auth, database, upload, messaging or payment changes. Run only in a properly isolated environment and review findings manually.
+- **Reuse decision:** Adapt after review. Never treat an automated report as proof that VYLO is secure, and never run untrusted target code on a developer's unsandboxed machine.
